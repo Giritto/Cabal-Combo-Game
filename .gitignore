@@ -1,0 +1,27 @@
+# Dependencies and build output
+node_modules/
+dist/
+
+# Downloaded sprite sheets (run: node scripts/fetch-assets.mjs)
+public/assets/*
+!public/assets/README.txt
+
+# Image or sound assets
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.bmp
+*.mp3
+*.wav
+*.flac
+
+# Misc
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
