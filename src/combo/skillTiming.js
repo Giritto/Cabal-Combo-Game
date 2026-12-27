@@ -110,7 +110,15 @@ export function resolveEventSeconds(skill, { source = TIMING_SOURCE.CAST_COMBO, 
 export function nextGaugeStart(successTime, skill, options) {
   const resolved = resolveEventSeconds(skill, options);
   const eventAt = successTime + resolved.seconds;
-  let gaugeStart = eventAt - HIT_REFERENCE;
+  let gaugeStart;
+
+if (resolved.duration > 2.0) {
+  // Long skills: start the next gauge when 70% of the cast has elapsed.
+  gaugeStart = successTime + resolved.duration * 0.70;
+} else {
+  // Short skills: preserve the original timing.
+  gaugeStart = eventAt - HIT_REFERENCE;
+}
   let clamped = false;
   if (gaugeStart < successTime) {
     gaugeStart = successTime;
