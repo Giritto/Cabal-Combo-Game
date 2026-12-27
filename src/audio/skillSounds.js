@@ -13,7 +13,8 @@ export const SOUND_ALIASES = Object.fromEntries(
 
 export const soundId = (skill) => SOUND_ALIASES[skill.id] ?? skill.id;
 
-export const soundFile = (skill) => `skill_${soundId(skill)}.ogg`;
+export const soundFile = (skill) =>
+  `skill_${String(soundId(skill)).padStart(3, '0')}.ogg`;
 
 const MAX_LATE = 0.15;
 
