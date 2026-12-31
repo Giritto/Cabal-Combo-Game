@@ -28,14 +28,3 @@ npm run build                # production build into dist/
 npm run preview              # preview the production build
 node --test src/combo/comboEngine.test.js   # run the timing tests
 ```
-
-## How to play
-
-- Press **Space** or the **Combo Start** skill (slot 1) to start a combo.
-- Time each skill with keys **1–9** (or click the slots). Space uses the first skill on
-  your bar that is off cooldown.
-- Pressing a skill that is still on cooldown does nothing — it is not a miss.
-- A miss (too early, too late, or no press before the deadline) ends the combo.
-- Difficulty rises with your hit count: **Easy 1–10**, **Medium 11–20**, **Hardest 21+**.
-- Click a skill in the list, then press 1–9 (or drag it) to put it on your bar.
-- Esc stops the combo.
